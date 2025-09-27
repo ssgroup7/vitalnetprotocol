@@ -1,0 +1,11 @@
+{
+  "appName": "Vital Network",
+  "logo": "assets/vi.png",
+  "apkPath": "assets/vital_network_app.apk",
+  "supportedChains": ["Ethereum", "Polygon", "Arbitrum"],
+  "initialStats": {
+    "totalAirdrops": 328,
+    "claimed": 14192,
+    "activeContracts": 53
+  }
+}

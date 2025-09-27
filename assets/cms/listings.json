@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Vital Token",
+    "symbol": "VITA",
+    "chain": "Ethereum",
+    "status": "Live",
+    "claimable": 120.5,
+    "eligibility": "Yes",
+    "contract": "0x0000000000000000000000000000000000000001"
+  },
+  {
+    "name": "AirdropX",
+    "symbol": "ADX",
+    "chain": "Polygon",
+    "status": "Upcoming",
+    "claimable": 0,
+    "eligibility": "Unknown",
+    "contract": "0x0000000000000000000000000000000000000002"
+  },
+  {
+    "name": "CommunityDrop",
+    "symbol": "CMD",
+    "chain": "Arbitrum",
+    "status": "Finished",
+    "claimable": 0,
+    "eligibility": "No",
+    "contract": "0x0000000000000000000000000000000000000003"
+  },
+  {
+    "name": "DeFi Protocol",
+    "symbol": "DEFI",
+    "chain": "BSC",
+    "status": "Live",
+    "claimable": 85.2,
+    "eligibility": "Yes",
+    "contract": "0x0000000000000000000000000000000000000004"
+  },
+  {
+    "name": "NFT Marketplace",
+    "symbol": "NFTM",
+    "chain": "Polygon",
+    "status": "Upcoming",
+    "claimable": 0,
+    "eligibility": "Unknown",
+    "contract": "0x0000000000000000000000000000000000000005"
+  },
+  {
+    "name": "Gaming Token",
+    "symbol": "GAME",
+    "chain": "Ethereum",
+    "status": "Live",
+    "claimable": 200.0,
+    "eligibility": "Yes",
+    "contract": "0x0000000000000000000000000000000000000006"
+  }
+]

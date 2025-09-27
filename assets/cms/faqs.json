@@ -1,0 +1,14 @@
+[
+  {"q": "What is Vital Network?", "a": "Vital Network aggregates and verifies token airdrops, lets you inspect contracts, and provides a companion Android APK for mobile claiming."},
+  {"q": "Is the APK safe to install?", "a": "The APK provided is for convenience. Always verify the checksum and only install from sources you trust. We recommend sandboxed devices for testing."},
+  {"q": "Do I need to connect my wallet?", "a": "No, browsing and inspection are read-only. Wallet is required only for initiating claim transactions."},
+  {"q": "Which chains are supported?", "a": "Initial release supports Ethereum and EVM-compatible chains. Multi-chain support is on the roadmap."},
+  {"q": "Are airdrops verified?", "a": "We show a verification badge based on metadata and community audits. Verification is not a guarantee — always perform independent checks."},
+  {"q": "Can Vital Network claim tokens for me?", "a": "No. Claiming requires user interaction with their wallet. Vital Network does not custody funds."},
+  {"q": "How are tokens listed?", "a": "Listings are gathered from public events, submissions, and indexers with verification status."},
+  {"q": "What if I interact with a malicious contract?", "a": "You may lose funds. Use the inspector and seek third-party audits. Interact at your own risk."},
+  {"q": "How often are listings updated?", "a": "Listings are refreshed regularly via scheduled crawlers; frequency is configurable."},
+  {"q": "Can projects submit their airdrops?", "a": "Yes. A submission flow is planned for later releases."},
+  {"q": "Does Vital Network provide legal or financial advice?", "a": "No. Information is for educational and discovery purposes only."},
+  {"q": "How can I contribute or report issues?", "a": "Join community channels or open an issue. For security, use the contact in README."}
+]
