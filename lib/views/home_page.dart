@@ -216,8 +216,8 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
 
   Future<void> _onDownloadApk() async {
     try {
-      // Use a free file hosting service for the APK
-      final uri = Uri.parse('https://drive.google.com/uc?export=download&id=YOUR_FILE_ID');
+      // Download from GitHub releases
+      final uri = Uri.parse('https://github.com/ssgroup7/vitalnetprotocol/releases/download/v1.0.0/Vital.apk');
       if (await canLaunchUrl(uri)) {
         await launchUrl(uri, mode: LaunchMode.externalApplication);
         return;
@@ -226,15 +226,26 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
       print('Error launching download URL: $e');
     }
     
-    // Show instructions if download fails
+    // Fallback: Open GitHub releases page
+    try {
+      final releasesUri = Uri.parse('https://github.com/ssgroup7/vitalnetprotocol/releases');
+      if (await canLaunchUrl(releasesUri)) {
+        await launchUrl(releasesUri, mode: LaunchMode.externalApplication);
+        return;
+      }
+    } catch (e) {
+      print('Error launching releases page: $e');
+    }
+    
+    // Show instructions if both fail
     if (mounted) {
       showDialog(
         context: context,
         builder: (context) => AlertDialog(
           title: const Text('Download Vital Network APK'),
           content: const Text(
-            'The APK file is not available for direct download at the moment. '
-            'Please contact us for the latest version or check back later.',
+            'Unable to open download link. Please visit our GitHub releases page manually:\n\n'
+            'https://github.com/ssgroup7/vitalnetprotocol/releases',
           ),
           actions: [
             TextButton(
